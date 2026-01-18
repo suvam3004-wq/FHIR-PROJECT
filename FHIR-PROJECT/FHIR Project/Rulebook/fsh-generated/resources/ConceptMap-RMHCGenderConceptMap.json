@@ -1,0 +1,40 @@
+{
+  "resourceType": "ConceptMap",
+  "id": "RMHCGenderConceptMap",
+  "url": "http://example.org/rmhc/ConceptMap/RMHCGenderConceptMap",
+  "title": "RMHC Gender ConceptMap",
+  "description": "ConceptMap to translate legacy RMHC gender codes into standard FHIR administrative gender values.",
+  "status": "active",
+  "sourceUri": "http://example.org/rmhc/gender",
+  "targetUri": "http://hl7.org/fhir/administrative-gender",
+  "group": [
+    {
+      "source": "http://example.org/rmhc/gender",
+      "target": "http://hl7.org/fhir/administrative-gender",
+      "element": [
+        {
+          "code": "M",
+          "display": "Male (Legacy)",
+          "target": [
+            {
+              "code": "male",
+              "display": "Male",
+              "equivalence": "equivalent"
+            }
+          ]
+        },
+        {
+          "code": "F",
+          "display": "Female (Legacy)",
+          "target": [
+            {
+              "code": "female",
+              "display": "Female",
+              "equivalence": "equivalent"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "outputFile": "ConceptMap-RMHCGenderConceptMap.json",
+    "fshName": "RMHCGenderConceptMap",
+    "fshType": "Instance",
+    "fshFile": "genderconcept.fsh",
+    "startLine": 1,
+    "endLine": 25
+  },
+  {
+    "outputFile": "StructureDefinition-rmhc-patient.json",
+    "fshName": "RMHCPatient",
+    "fshType": "Profile",
+    "fshFile": "PatientProfile.fsh",
+    "startLine": 1,
+    "endLine": 16
+  }
+]
